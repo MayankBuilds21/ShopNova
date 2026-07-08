@@ -7,7 +7,7 @@ import {
   Shield, Truck, RefreshCw, Zap,
   Plus, Minus, Share2, CheckCircle
 } from "lucide-react";
-import Navbar from "../components/Navbar";
+import Navbar from "../../components/Navbar";
 
 const products: Record<string, {
   name: string; price: number; original: number;
