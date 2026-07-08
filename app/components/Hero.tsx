@@ -121,73 +121,81 @@ export default function Hero() {
         </motion.p>
 
         {/* CTA Buttons */}
-        <motion.div
-        // Start for Free button
-        onClick={() => window.location.href = "/auth/register"}
-        
-        // Watch Demo button  
-        onClick={() => window.location.href = "/marketplace"}
+<motion.div
+  initial={{ opacity: 0, y: 30 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.7, delay: 0.3 }}
+  style={{
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: "16px",
+    flexWrap: "wrap",
+    marginBottom: "56px",
+  }}
+>
+  <motion.button
+    onClick={() => (window.location.href = "/auth/register")}
+    whileHover={{ scale: 1.05, boxShadow: "0 0 40px rgba(0,229,255,0.5)" }}
+    whileTap={{ scale: 0.95 }}
+    style={{
+      padding: "14px 32px",
+      background: "#00E5FF",
+      border: "none",
+      borderRadius: "12px",
+      color: "#050816",
+      fontSize: "15px",
+      fontWeight: 700,
+      cursor: "pointer",
+      display: "flex",
+      alignItems: "center",
+      gap: "8px",
+    }}
+  >
+    Start for Free <ArrowRight size={18} />
+  </motion.button>
 
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.3 }}
-          style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            gap: "16px",
-            flexWrap: "wrap",
-            marginBottom: "56px",
-          }}
-        >
-          <motion.button
-            whileHover={{ scale: 1.05, boxShadow: "0 0 40px rgba(0,229,255,0.5)" }}
-            whileTap={{ scale: 0.95 }}
-            style={{
-              padding: "14px 32px",
-              background: "#00E5FF",
-              border: "none",
-              borderRadius: "12px",
-              color: "#050816",
-              fontSize: "15px",
-              fontWeight: 700,
-              cursor: "pointer",
-              display: "flex",
-              alignItems: "center",
-              gap: "8px",
-            }}
-          >
-            Start for Free <ArrowRight size={18} />
-          </motion.button>
+  <motion.button
+    onClick={() => (window.location.href = "/marketplace")}
+    whileHover={{ scale: 1.05 }}
+    whileTap={{ scale: 0.95 }}
+    style={{
+      padding: "14px 32px",
+      background: "rgba(17,24,39,0.6)",
+      backdropFilter: "blur(12px)",
+      border: "1px solid rgba(0,229,255,0.3)",
+      borderRadius: "12px",
+      color: "#FFFFFF",
+      fontSize: "15px",
+      fontWeight: 600,
+      cursor: "pointer",
+      display: "flex",
+      alignItems: "center",
+      gap: "10px",
+    }}
+  >
+    <div
+      style={{
+        width: "26px",
+        height: "26px",
+        borderRadius: "50%",
+        background: "#00E5FF",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+      }}
+    >
+      <Play
+        size={10}
+        fill="#050816"
+        color="#050816"
+        style={{ marginLeft: "2px" }}
+      />
+    </div>
 
-          <motion.button
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            style={{
-              padding: "14px 32px",
-              background: "rgba(17,24,39,0.6)",
-              backdropFilter: "blur(12px)",
-              border: "1px solid rgba(0,229,255,0.3)",
-              borderRadius: "12px",
-              color: "#FFFFFF",
-              fontSize: "15px",
-              fontWeight: 600,
-              cursor: "pointer",
-              display: "flex",
-              alignItems: "center",
-              gap: "10px",
-            }}
-          >
-            <div style={{
-              width: "26px", height: "26px", borderRadius: "50%",
-              background: "#00E5FF",
-              display: "flex", alignItems: "center", justifyContent: "center",
-            }}>
-              <Play size={10} fill="#050816" color="#050816" style={{ marginLeft: "2px" }} />
-            </div>
-            Watch Demo
-          </motion.button>
-        </motion.div>
+    Watch Demo
+  </motion.button>
+</motion.div>
 
         {/* Social Proof */}
         <motion.div
